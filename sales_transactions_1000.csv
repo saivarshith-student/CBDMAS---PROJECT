@@ -1,0 +1,1001 @@
+TransactionID,SalesDate,ProductID,ProductName,Category,Quantity,UnitPrice,TotalAmount,PaymentMode
+1,24-06-25,4,Shampoo,Personal Care,11,120,1320,UPI
+2,27-07-25,3,Soap,Personal Care,2,30,60,Card
+3,02-06-25,2,Wheat,Groceries,7,45,315,Cash
+4,13-01-25,5,Biscuit,Snacks,8,20,160,UPI
+5,10-04-25,9,Toothpaste,Personal Care,1,90,90,Card
+6,02-04-25,1,Rice,Groceries,10,50,500,UPI
+7,18-08-25,5,Biscuit,Snacks,13,20,260,Cash
+8,22-01-25,9,Toothpaste,Personal Care,13,90,1170,UPI
+9,11-06-25,7,Curd,Dairy,12,30,360,UPI
+10,08-11-25,4,Shampoo,Personal Care,19,120,2280,UPI
+11,07-05-25,10,Chocolate,Snacks,16,25,400,Card
+12,08-10-25,2,Wheat,Groceries,18,45,810,Cash
+13,01-06-25,9,Toothpaste,Personal Care,9,90,810,UPI
+14,14-10-25,2,Wheat,Groceries,13,45,585,Cash
+15,03-08-25,2,Wheat,Groceries,11,45,495,Cash
+16,01-12-25,1,Rice,Groceries,17,50,850,UPI
+17,06-03-25,4,Shampoo,Personal Care,2,120,240,UPI
+18,28-10-25,1,Rice,Groceries,19,50,950,UPI
+19,18-03-25,3,Soap,Personal Care,5,30,150,UPI
+20,06-07-25,4,Shampoo,Personal Care,3,120,360,Cash
+21,04-12-25,4,Shampoo,Personal Care,9,120,1080,Cash
+22,07-03-25,3,Soap,Personal Care,3,30,90,Cash
+23,24-10-25,6,Milk,Dairy,6,25,150,UPI
+24,11-10-25,10,Chocolate,Snacks,18,25,450,UPI
+25,22-08-25,10,Chocolate,Snacks,5,25,125,Cash
+26,28-01-25,10,Chocolate,Snacks,12,25,300,Card
+27,14-09-25,4,Shampoo,Personal Care,20,120,2400,Card
+28,05-03-25,10,Chocolate,Snacks,18,25,450,Cash
+29,02-08-25,9,Toothpaste,Personal Care,4,90,360,Cash
+30,03-09-25,5,Biscuit,Snacks,4,20,80,Card
+31,29-03-25,8,Oil,Groceries,13,180,2340,UPI
+32,23-12-25,8,Oil,Groceries,12,180,2160,Cash
+33,21-01-25,7,Curd,Dairy,17,30,510,Card
+34,03-03-25,2,Wheat,Groceries,1,45,45,Card
+35,12-08-25,7,Curd,Dairy,7,30,210,Cash
+36,22-12-25,9,Toothpaste,Personal Care,4,90,360,UPI
+37,03-09-25,7,Curd,Dairy,3,30,90,UPI
+38,08-03-25,9,Toothpaste,Personal Care,20,90,1800,Cash
+39,20-03-25,9,Toothpaste,Personal Care,10,90,900,Cash
+40,06-12-25,7,Curd,Dairy,8,30,240,Card
+41,09-03-25,8,Oil,Groceries,15,180,2700,Cash
+42,15-11-25,6,Milk,Dairy,3,25,75,Cash
+43,13-12-25,3,Soap,Personal Care,10,30,300,UPI
+44,31-12-25,8,Oil,Groceries,14,180,2520,Cash
+45,19-02-25,6,Milk,Dairy,5,25,125,Card
+46,25-04-25,7,Curd,Dairy,17,30,510,UPI
+47,02-07-25,2,Wheat,Groceries,19,45,855,Cash
+48,11-01-25,8,Oil,Groceries,15,180,2700,Card
+49,24-06-25,10,Chocolate,Snacks,5,25,125,UPI
+50,13-11-25,10,Chocolate,Snacks,9,25,225,Cash
+51,15-11-25,3,Soap,Personal Care,18,30,540,UPI
+52,23-06-25,2,Wheat,Groceries,3,45,135,Cash
+53,03-06-25,9,Toothpaste,Personal Care,16,90,1440,Cash
+54,07-06-25,10,Chocolate,Snacks,19,25,475,Card
+55,04-10-25,4,Shampoo,Personal Care,12,120,1440,UPI
+56,17-10-25,4,Shampoo,Personal Care,7,120,840,UPI
+57,05-11-25,8,Oil,Groceries,3,180,540,Card
+58,27-08-25,2,Wheat,Groceries,16,45,720,Cash
+59,03-04-25,9,Toothpaste,Personal Care,16,90,1440,Card
+60,29-03-25,3,Soap,Personal Care,1,30,30,Card
+61,21-09-25,10,Chocolate,Snacks,8,25,200,UPI
+62,26-11-25,6,Milk,Dairy,11,25,275,Card
+63,22-10-25,6,Milk,Dairy,4,25,100,Cash
+64,16-12-25,10,Chocolate,Snacks,14,25,350,UPI
+65,31-08-25,6,Milk,Dairy,20,25,500,UPI
+66,27-03-25,7,Curd,Dairy,19,30,570,Cash
+67,20-05-25,9,Toothpaste,Personal Care,20,90,1800,Cash
+68,09-11-25,7,Curd,Dairy,13,30,390,Card
+69,21-07-25,3,Soap,Personal Care,9,30,270,Card
+70,18-05-25,2,Wheat,Groceries,18,45,810,Cash
+71,25-08-25,4,Shampoo,Personal Care,1,120,120,Cash
+72,02-11-25,8,Oil,Groceries,7,180,1260,Card
+73,01-01-25,10,Chocolate,Snacks,5,25,125,Cash
+74,14-02-25,5,Biscuit,Snacks,17,20,340,Card
+75,27-05-25,4,Shampoo,Personal Care,14,120,1680,Cash
+76,05-10-25,1,Rice,Groceries,8,50,400,UPI
+77,31-12-25,6,Milk,Dairy,1,25,25,Card
+78,16-11-25,9,Toothpaste,Personal Care,7,90,630,UPI
+79,09-04-25,9,Toothpaste,Personal Care,20,90,1800,UPI
+80,04-01-25,10,Chocolate,Snacks,18,25,450,Cash
+81,05-10-25,10,Chocolate,Snacks,8,25,200,Cash
+82,03-02-25,2,Wheat,Groceries,14,45,630,UPI
+83,09-05-25,4,Shampoo,Personal Care,12,120,1440,Card
+84,11-09-25,9,Toothpaste,Personal Care,16,90,1440,Cash
+85,18-02-25,9,Toothpaste,Personal Care,13,90,1170,Cash
+86,27-10-25,1,Rice,Groceries,14,50,700,UPI
+87,19-04-25,5,Biscuit,Snacks,4,20,80,Card
+88,26-06-25,9,Toothpaste,Personal Care,17,90,1530,UPI
+89,29-03-25,1,Rice,Groceries,19,50,950,Card
+90,25-10-25,3,Soap,Personal Care,15,30,450,Card
+91,20-03-25,3,Soap,Personal Care,7,30,210,UPI
+92,27-12-25,1,Rice,Groceries,16,50,800,Card
+93,22-02-25,2,Wheat,Groceries,8,45,360,Card
+94,09-04-25,5,Biscuit,Snacks,15,20,300,Card
+95,10-11-25,4,Shampoo,Personal Care,9,120,1080,Cash
+96,29-08-25,3,Soap,Personal Care,9,30,270,UPI
+97,01-12-25,1,Rice,Groceries,14,50,700,UPI
+98,07-02-25,9,Toothpaste,Personal Care,1,90,90,Cash
+99,18-09-25,1,Rice,Groceries,20,50,1000,UPI
+100,18-02-25,10,Chocolate,Snacks,6,25,150,Card
+101,23-05-25,6,Milk,Dairy,10,25,250,UPI
+102,08-10-25,3,Soap,Personal Care,14,30,420,Cash
+103,09-09-25,3,Soap,Personal Care,14,30,420,Cash
+104,17-08-25,10,Chocolate,Snacks,11,25,275,Card
+105,25-07-25,9,Toothpaste,Personal Care,15,90,1350,UPI
+106,06-04-25,2,Wheat,Groceries,20,45,900,UPI
+107,21-08-25,6,Milk,Dairy,3,25,75,UPI
+108,14-11-25,8,Oil,Groceries,18,180,3240,Cash
+109,15-08-25,10,Chocolate,Snacks,14,25,350,UPI
+110,27-11-25,10,Chocolate,Snacks,10,25,250,Cash
+111,04-03-25,4,Shampoo,Personal Care,9,120,1080,Card
+112,20-03-25,7,Curd,Dairy,5,30,150,Cash
+113,16-12-25,5,Biscuit,Snacks,10,20,200,Cash
+114,01-01-25,6,Milk,Dairy,10,25,250,Card
+115,28-12-25,4,Shampoo,Personal Care,17,120,2040,UPI
+116,15-05-25,5,Biscuit,Snacks,20,20,400,Cash
+117,17-07-25,5,Biscuit,Snacks,7,20,140,Cash
+118,21-05-25,6,Milk,Dairy,14,25,350,Cash
+119,10-03-25,1,Rice,Groceries,20,50,1000,UPI
+120,11-12-25,6,Milk,Dairy,20,25,500,Cash
+121,10-10-25,10,Chocolate,Snacks,13,25,325,Card
+122,12-09-25,7,Curd,Dairy,8,30,240,UPI
+123,17-11-25,3,Soap,Personal Care,15,30,450,Cash
+124,09-02-25,6,Milk,Dairy,12,25,300,Card
+125,18-03-25,5,Biscuit,Snacks,7,20,140,UPI
+126,19-09-25,3,Soap,Personal Care,15,30,450,Card
+127,04-07-25,10,Chocolate,Snacks,8,25,200,UPI
+128,03-10-25,9,Toothpaste,Personal Care,15,90,1350,Card
+129,28-07-25,1,Rice,Groceries,12,50,600,Cash
+130,25-10-25,4,Shampoo,Personal Care,1,120,120,Cash
+131,17-05-25,3,Soap,Personal Care,19,30,570,Cash
+132,01-09-25,1,Rice,Groceries,11,50,550,UPI
+133,09-01-25,2,Wheat,Groceries,16,45,720,UPI
+134,09-12-25,9,Toothpaste,Personal Care,7,90,630,Card
+135,22-12-25,1,Rice,Groceries,13,50,650,Cash
+136,17-04-25,6,Milk,Dairy,1,25,25,UPI
+137,08-06-25,6,Milk,Dairy,2,25,50,Cash
+138,25-02-25,10,Chocolate,Snacks,13,25,325,Card
+139,21-02-25,2,Wheat,Groceries,6,45,270,Cash
+140,11-05-25,1,Rice,Groceries,5,50,250,Card
+141,01-08-25,3,Soap,Personal Care,15,30,450,UPI
+142,25-03-25,5,Biscuit,Snacks,14,20,280,Cash
+143,22-03-25,10,Chocolate,Snacks,15,25,375,Cash
+144,19-12-25,7,Curd,Dairy,16,30,480,Cash
+145,19-05-25,5,Biscuit,Snacks,7,20,140,Card
+146,14-07-25,7,Curd,Dairy,10,30,300,Cash
+147,11-02-25,5,Biscuit,Snacks,17,20,340,Card
+148,08-07-25,10,Chocolate,Snacks,19,25,475,Cash
+149,26-11-25,1,Rice,Groceries,15,50,750,UPI
+150,21-07-25,3,Soap,Personal Care,1,30,30,Card
+151,12-06-25,3,Soap,Personal Care,9,30,270,UPI
+152,06-07-25,8,Oil,Groceries,6,180,1080,UPI
+153,13-09-25,10,Chocolate,Snacks,6,25,150,Cash
+154,26-09-25,2,Wheat,Groceries,17,45,765,UPI
+155,05-08-25,5,Biscuit,Snacks,17,20,340,Card
+156,27-08-25,7,Curd,Dairy,7,30,210,Cash
+157,19-10-25,1,Rice,Groceries,17,50,850,UPI
+158,28-07-25,4,Shampoo,Personal Care,3,120,360,Cash
+159,06-04-25,1,Rice,Groceries,5,50,250,UPI
+160,11-09-25,4,Shampoo,Personal Care,4,120,480,Card
+161,16-08-25,5,Biscuit,Snacks,4,20,80,Cash
+162,10-03-25,3,Soap,Personal Care,7,30,210,Cash
+163,28-09-25,1,Rice,Groceries,18,50,900,Card
+164,17-03-25,10,Chocolate,Snacks,6,25,150,UPI
+165,21-02-25,5,Biscuit,Snacks,6,20,120,Cash
+166,25-03-25,7,Curd,Dairy,10,30,300,Card
+167,07-01-25,4,Shampoo,Personal Care,1,120,120,Cash
+168,16-11-25,5,Biscuit,Snacks,10,20,200,UPI
+169,07-08-25,1,Rice,Groceries,10,50,500,Cash
+170,06-03-25,5,Biscuit,Snacks,5,20,100,Card
+171,08-03-25,5,Biscuit,Snacks,17,20,340,UPI
+172,17-01-25,3,Soap,Personal Care,4,30,120,Card
+173,02-08-25,6,Milk,Dairy,7,25,175,UPI
+174,03-05-25,7,Curd,Dairy,19,30,570,Cash
+175,20-09-25,1,Rice,Groceries,12,50,600,Cash
+176,21-08-25,7,Curd,Dairy,16,30,480,Cash
+177,11-01-25,7,Curd,Dairy,16,30,480,Cash
+178,18-10-25,2,Wheat,Groceries,2,45,90,Cash
+179,29-04-25,10,Chocolate,Snacks,20,25,500,UPI
+180,08-10-25,3,Soap,Personal Care,5,30,150,UPI
+181,10-11-25,9,Toothpaste,Personal Care,3,90,270,Card
+182,08-08-25,9,Toothpaste,Personal Care,9,90,810,Cash
+183,30-08-25,10,Chocolate,Snacks,1,25,25,Card
+184,07-04-25,9,Toothpaste,Personal Care,19,90,1710,Cash
+185,28-03-25,5,Biscuit,Snacks,5,20,100,Cash
+186,19-01-25,9,Toothpaste,Personal Care,14,90,1260,Cash
+187,23-07-25,1,Rice,Groceries,19,50,950,UPI
+188,18-01-25,2,Wheat,Groceries,8,45,360,Card
+189,30-04-25,6,Milk,Dairy,7,25,175,Cash
+190,28-09-25,10,Chocolate,Snacks,7,25,175,Cash
+191,08-04-25,8,Oil,Groceries,17,180,3060,UPI
+192,07-10-25,4,Shampoo,Personal Care,6,120,720,Cash
+193,04-01-25,1,Rice,Groceries,2,50,100,UPI
+194,27-08-25,5,Biscuit,Snacks,17,20,340,UPI
+195,21-03-25,2,Wheat,Groceries,10,45,450,Card
+196,22-03-25,5,Biscuit,Snacks,15,20,300,Cash
+197,19-09-25,1,Rice,Groceries,20,50,1000,UPI
+198,12-08-25,2,Wheat,Groceries,16,45,720,UPI
+199,06-05-25,4,Shampoo,Personal Care,1,120,120,UPI
+200,30-03-25,1,Rice,Groceries,18,50,900,Card
+201,01-10-25,9,Toothpaste,Personal Care,3,90,270,UPI
+202,10-07-25,2,Wheat,Groceries,9,45,405,Card
+203,22-05-25,7,Curd,Dairy,2,30,60,UPI
+204,22-01-25,2,Wheat,Groceries,10,45,450,Card
+205,13-01-25,5,Biscuit,Snacks,11,20,220,UPI
+206,05-02-25,2,Wheat,Groceries,7,45,315,UPI
+207,25-11-25,9,Toothpaste,Personal Care,2,90,180,UPI
+208,06-06-25,6,Milk,Dairy,10,25,250,UPI
+209,30-05-25,7,Curd,Dairy,12,30,360,Card
+210,16-04-25,5,Biscuit,Snacks,12,20,240,Cash
+211,01-04-25,2,Wheat,Groceries,4,45,180,Card
+212,12-10-25,6,Milk,Dairy,18,25,450,Card
+213,07-01-25,1,Rice,Groceries,14,50,700,Card
+214,01-10-25,6,Milk,Dairy,15,25,375,Cash
+215,05-03-25,8,Oil,Groceries,19,180,3420,Cash
+216,19-04-25,9,Toothpaste,Personal Care,15,90,1350,Card
+217,04-10-25,7,Curd,Dairy,6,30,180,Card
+218,17-10-25,5,Biscuit,Snacks,5,20,100,UPI
+219,29-06-25,2,Wheat,Groceries,6,45,270,Card
+220,15-09-25,1,Rice,Groceries,11,50,550,Card
+221,26-08-25,7,Curd,Dairy,3,30,90,Cash
+222,13-11-25,8,Oil,Groceries,14,180,2520,UPI
+223,15-10-25,1,Rice,Groceries,19,50,950,Cash
+224,31-10-25,7,Curd,Dairy,2,30,60,UPI
+225,11-03-25,9,Toothpaste,Personal Care,8,90,720,UPI
+226,11-06-25,6,Milk,Dairy,4,25,100,Cash
+227,31-07-25,6,Milk,Dairy,17,25,425,Cash
+228,27-10-25,5,Biscuit,Snacks,18,20,360,Cash
+229,06-06-25,8,Oil,Groceries,9,180,1620,UPI
+230,31-05-25,9,Toothpaste,Personal Care,17,90,1530,Cash
+231,18-08-25,2,Wheat,Groceries,12,45,540,UPI
+232,21-04-25,7,Curd,Dairy,2,30,60,Card
+233,04-09-25,1,Rice,Groceries,15,50,750,Cash
+234,09-12-25,4,Shampoo,Personal Care,6,120,720,Card
+235,19-09-25,7,Curd,Dairy,7,30,210,Cash
+236,28-11-25,8,Oil,Groceries,9,180,1620,Card
+237,05-04-25,5,Biscuit,Snacks,3,20,60,Cash
+238,25-01-25,7,Curd,Dairy,14,30,420,UPI
+239,07-01-25,8,Oil,Groceries,12,180,2160,UPI
+240,04-12-25,9,Toothpaste,Personal Care,20,90,1800,Cash
+241,12-10-25,7,Curd,Dairy,6,30,180,Card
+242,11-01-25,3,Soap,Personal Care,13,30,390,UPI
+243,14-09-25,2,Wheat,Groceries,11,45,495,Card
+244,11-02-25,2,Wheat,Groceries,5,45,225,UPI
+245,13-02-25,5,Biscuit,Snacks,8,20,160,UPI
+246,06-11-25,2,Wheat,Groceries,1,45,45,UPI
+247,29-03-25,10,Chocolate,Snacks,5,25,125,Card
+248,08-04-25,7,Curd,Dairy,3,30,90,Card
+249,18-02-25,6,Milk,Dairy,8,25,200,Card
+250,07-11-25,4,Shampoo,Personal Care,18,120,2160,Card
+251,14-02-25,5,Biscuit,Snacks,16,20,320,UPI
+252,16-01-25,2,Wheat,Groceries,17,45,765,UPI
+253,30-12-25,3,Soap,Personal Care,5,30,150,Cash
+254,06-01-25,8,Oil,Groceries,2,180,360,Cash
+255,27-04-25,10,Chocolate,Snacks,17,25,425,Card
+256,11-05-25,1,Rice,Groceries,17,50,850,Card
+257,02-10-25,4,Shampoo,Personal Care,17,120,2040,Cash
+258,12-02-25,8,Oil,Groceries,6,180,1080,UPI
+259,05-07-25,9,Toothpaste,Personal Care,13,90,1170,Card
+260,15-04-25,6,Milk,Dairy,17,25,425,Card
+261,18-06-25,2,Wheat,Groceries,17,45,765,Card
+262,24-10-25,8,Oil,Groceries,14,180,2520,Cash
+263,21-02-25,1,Rice,Groceries,2,50,100,UPI
+264,24-12-25,7,Curd,Dairy,10,30,300,Card
+265,31-08-25,5,Biscuit,Snacks,5,20,100,Card
+266,06-09-25,2,Wheat,Groceries,17,45,765,Card
+267,21-04-25,6,Milk,Dairy,15,25,375,Card
+268,15-12-25,10,Chocolate,Snacks,8,25,200,UPI
+269,09-10-25,2,Wheat,Groceries,13,45,585,Card
+270,21-11-25,10,Chocolate,Snacks,19,25,475,UPI
+271,06-09-25,2,Wheat,Groceries,3,45,135,Cash
+272,28-05-25,7,Curd,Dairy,11,30,330,Card
+273,21-11-25,5,Biscuit,Snacks,7,20,140,Card
+274,05-03-25,3,Soap,Personal Care,2,30,60,UPI
+275,01-03-25,6,Milk,Dairy,13,25,325,Card
+276,10-02-25,8,Oil,Groceries,6,180,1080,Cash
+277,13-04-25,6,Milk,Dairy,17,25,425,Card
+278,14-11-25,2,Wheat,Groceries,18,45,810,UPI
+279,18-06-25,3,Soap,Personal Care,16,30,480,Card
+280,05-12-25,3,Soap,Personal Care,3,30,90,Card
+281,16-06-25,10,Chocolate,Snacks,20,25,500,Card
+282,10-04-25,2,Wheat,Groceries,3,45,135,UPI
+283,22-09-25,7,Curd,Dairy,9,30,270,UPI
+284,29-07-25,1,Rice,Groceries,15,50,750,Cash
+285,23-04-25,1,Rice,Groceries,20,50,1000,UPI
+286,17-04-25,4,Shampoo,Personal Care,12,120,1440,Cash
+287,12-06-25,6,Milk,Dairy,14,25,350,Card
+288,28-06-25,8,Oil,Groceries,3,180,540,Cash
+289,13-10-25,8,Oil,Groceries,14,180,2520,Cash
+290,01-01-25,4,Shampoo,Personal Care,17,120,2040,Card
+291,20-01-25,4,Shampoo,Personal Care,7,120,840,Card
+292,26-07-25,5,Biscuit,Snacks,1,20,20,Cash
+293,22-03-25,3,Soap,Personal Care,11,30,330,Card
+294,03-11-25,3,Soap,Personal Care,10,30,300,UPI
+295,24-07-25,2,Wheat,Groceries,12,45,540,Card
+296,29-10-25,6,Milk,Dairy,5,25,125,Cash
+297,20-03-25,8,Oil,Groceries,20,180,3600,Cash
+298,29-11-25,3,Soap,Personal Care,7,30,210,Card
+299,05-12-25,10,Chocolate,Snacks,20,25,500,Card
+300,28-11-25,7,Curd,Dairy,11,30,330,Cash
+301,13-06-25,9,Toothpaste,Personal Care,15,90,1350,Card
+302,26-01-25,2,Wheat,Groceries,7,45,315,Cash
+303,29-01-25,9,Toothpaste,Personal Care,5,90,450,UPI
+304,03-07-25,2,Wheat,Groceries,6,45,270,UPI
+305,28-07-25,4,Shampoo,Personal Care,3,120,360,UPI
+306,28-12-25,10,Chocolate,Snacks,6,25,150,Cash
+307,16-04-25,5,Biscuit,Snacks,2,20,40,Card
+308,30-10-25,8,Oil,Groceries,6,180,1080,UPI
+309,04-08-25,4,Shampoo,Personal Care,16,120,1920,Cash
+310,07-06-25,3,Soap,Personal Care,20,30,600,Cash
+311,13-05-25,7,Curd,Dairy,4,30,120,Card
+312,24-01-25,8,Oil,Groceries,15,180,2700,Card
+313,21-06-25,7,Curd,Dairy,15,30,450,Cash
+314,05-04-25,3,Soap,Personal Care,10,30,300,Card
+315,22-07-25,9,Toothpaste,Personal Care,3,90,270,Card
+316,05-11-25,4,Shampoo,Personal Care,14,120,1680,UPI
+317,22-09-25,10,Chocolate,Snacks,16,25,400,Cash
+318,10-09-25,9,Toothpaste,Personal Care,1,90,90,UPI
+319,04-09-25,9,Toothpaste,Personal Care,18,90,1620,UPI
+320,04-02-25,6,Milk,Dairy,8,25,200,Cash
+321,21-02-25,8,Oil,Groceries,18,180,3240,Card
+322,05-06-25,9,Toothpaste,Personal Care,15,90,1350,Cash
+323,10-09-25,5,Biscuit,Snacks,18,20,360,UPI
+324,24-10-25,7,Curd,Dairy,3,30,90,Cash
+325,29-01-25,1,Rice,Groceries,8,50,400,UPI
+326,28-03-25,8,Oil,Groceries,15,180,2700,UPI
+327,28-01-25,6,Milk,Dairy,10,25,250,Card
+328,13-11-25,8,Oil,Groceries,18,180,3240,Cash
+329,07-06-25,2,Wheat,Groceries,12,45,540,Card
+330,28-09-25,7,Curd,Dairy,12,30,360,Card
+331,09-04-25,2,Wheat,Groceries,11,45,495,Card
+332,17-03-25,3,Soap,Personal Care,15,30,450,Card
+333,11-11-25,8,Oil,Groceries,11,180,1980,UPI
+334,08-02-25,9,Toothpaste,Personal Care,8,90,720,Cash
+335,09-07-25,10,Chocolate,Snacks,11,25,275,UPI
+336,05-04-25,1,Rice,Groceries,19,50,950,UPI
+337,28-04-25,6,Milk,Dairy,17,25,425,Cash
+338,29-08-25,6,Milk,Dairy,16,25,400,Card
+339,31-08-25,6,Milk,Dairy,7,25,175,UPI
+340,14-11-25,10,Chocolate,Snacks,6,25,150,UPI
+341,26-09-25,10,Chocolate,Snacks,6,25,150,Card
+342,27-10-25,5,Biscuit,Snacks,3,20,60,Card
+343,16-06-25,4,Shampoo,Personal Care,17,120,2040,Card
+344,03-06-25,3,Soap,Personal Care,7,30,210,UPI
+345,08-05-25,1,Rice,Groceries,3,50,150,Card
+346,16-10-25,9,Toothpaste,Personal Care,11,90,990,UPI
+347,31-07-25,8,Oil,Groceries,12,180,2160,Card
+348,27-11-25,10,Chocolate,Snacks,3,25,75,UPI
+349,30-11-25,2,Wheat,Groceries,9,45,405,UPI
+350,29-10-25,4,Shampoo,Personal Care,11,120,1320,Card
+351,27-06-25,9,Toothpaste,Personal Care,19,90,1710,Card
+352,27-09-25,7,Curd,Dairy,3,30,90,Cash
+353,16-01-25,2,Wheat,Groceries,18,45,810,Card
+354,22-05-25,10,Chocolate,Snacks,5,25,125,Cash
+355,07-06-25,8,Oil,Groceries,2,180,360,Cash
+356,03-04-25,7,Curd,Dairy,6,30,180,Card
+357,16-02-25,5,Biscuit,Snacks,2,20,40,UPI
+358,16-11-25,7,Curd,Dairy,4,30,120,Cash
+359,16-12-25,7,Curd,Dairy,19,30,570,Card
+360,02-05-25,6,Milk,Dairy,16,25,400,UPI
+361,25-10-25,5,Biscuit,Snacks,8,20,160,Cash
+362,08-09-25,3,Soap,Personal Care,17,30,510,Cash
+363,28-11-25,9,Toothpaste,Personal Care,11,90,990,Card
+364,19-02-25,4,Shampoo,Personal Care,11,120,1320,Card
+365,21-05-25,7,Curd,Dairy,1,30,30,Cash
+366,21-01-25,2,Wheat,Groceries,4,45,180,Cash
+367,19-06-25,8,Oil,Groceries,12,180,2160,Cash
+368,25-12-25,6,Milk,Dairy,13,25,325,Cash
+369,23-12-25,8,Oil,Groceries,9,180,1620,Cash
+370,15-11-25,7,Curd,Dairy,9,30,270,UPI
+371,29-07-25,7,Curd,Dairy,14,30,420,Card
+372,12-10-25,6,Milk,Dairy,20,25,500,Cash
+373,27-06-25,5,Biscuit,Snacks,15,20,300,Card
+374,31-10-25,3,Soap,Personal Care,18,30,540,Cash
+375,18-04-25,10,Chocolate,Snacks,3,25,75,UPI
+376,07-11-25,6,Milk,Dairy,16,25,400,UPI
+377,03-08-25,6,Milk,Dairy,5,25,125,Card
+378,13-06-25,9,Toothpaste,Personal Care,5,90,450,UPI
+379,03-05-25,6,Milk,Dairy,13,25,325,Card
+380,14-03-25,5,Biscuit,Snacks,9,20,180,UPI
+381,22-12-25,8,Oil,Groceries,5,180,900,Card
+382,06-04-25,8,Oil,Groceries,14,180,2520,UPI
+383,18-10-25,6,Milk,Dairy,20,25,500,Cash
+384,23-03-25,2,Wheat,Groceries,19,45,855,UPI
+385,21-09-25,7,Curd,Dairy,11,30,330,Card
+386,11-11-25,1,Rice,Groceries,4,50,200,Card
+387,14-05-25,1,Rice,Groceries,17,50,850,Cash
+388,24-04-25,8,Oil,Groceries,6,180,1080,UPI
+389,10-08-25,8,Oil,Groceries,20,180,3600,Cash
+390,01-10-25,2,Wheat,Groceries,14,45,630,UPI
+391,16-08-25,8,Oil,Groceries,5,180,900,Cash
+392,01-09-25,7,Curd,Dairy,6,30,180,Cash
+393,29-03-25,1,Rice,Groceries,3,50,150,UPI
+394,26-05-25,2,Wheat,Groceries,20,45,900,Card
+395,27-04-25,3,Soap,Personal Care,4,30,120,Cash
+396,21-11-25,6,Milk,Dairy,19,25,475,Cash
+397,28-10-25,8,Oil,Groceries,18,180,3240,UPI
+398,27-12-25,6,Milk,Dairy,11,25,275,Card
+399,14-07-25,2,Wheat,Groceries,16,45,720,UPI
+400,09-10-25,4,Shampoo,Personal Care,12,120,1440,UPI
+401,02-09-25,5,Biscuit,Snacks,20,20,400,Card
+402,16-04-25,1,Rice,Groceries,5,50,250,Cash
+403,15-05-25,6,Milk,Dairy,8,25,200,Cash
+404,31-01-25,6,Milk,Dairy,20,25,500,Cash
+405,09-07-25,4,Shampoo,Personal Care,7,120,840,Cash
+406,28-04-25,7,Curd,Dairy,6,30,180,Cash
+407,30-06-25,3,Soap,Personal Care,12,30,360,UPI
+408,02-04-25,3,Soap,Personal Care,2,30,60,Cash
+409,16-06-25,10,Chocolate,Snacks,1,25,25,Cash
+410,02-08-25,5,Biscuit,Snacks,4,20,80,Cash
+411,05-02-25,3,Soap,Personal Care,8,30,240,UPI
+412,25-07-25,5,Biscuit,Snacks,8,20,160,UPI
+413,20-09-25,4,Shampoo,Personal Care,5,120,600,UPI
+414,11-09-25,1,Rice,Groceries,7,50,350,UPI
+415,15-08-25,8,Oil,Groceries,2,180,360,Cash
+416,26-07-25,1,Rice,Groceries,7,50,350,Card
+417,13-04-25,3,Soap,Personal Care,13,30,390,UPI
+418,29-09-25,3,Soap,Personal Care,5,30,150,UPI
+419,30-12-25,6,Milk,Dairy,16,25,400,UPI
+420,23-10-25,3,Soap,Personal Care,19,30,570,Cash
+421,14-08-25,1,Rice,Groceries,15,50,750,Cash
+422,23-09-25,9,Toothpaste,Personal Care,19,90,1710,UPI
+423,27-07-25,8,Oil,Groceries,13,180,2340,UPI
+424,20-01-25,5,Biscuit,Snacks,17,20,340,Card
+425,10-08-25,8,Oil,Groceries,9,180,1620,Cash
+426,28-01-25,6,Milk,Dairy,19,25,475,Card
+427,24-02-25,2,Wheat,Groceries,11,45,495,Cash
+428,22-03-25,3,Soap,Personal Care,13,30,390,Cash
+429,11-12-25,10,Chocolate,Snacks,14,25,350,UPI
+430,01-07-25,3,Soap,Personal Care,13,30,390,UPI
+431,17-12-25,8,Oil,Groceries,7,180,1260,Card
+432,25-01-25,2,Wheat,Groceries,4,45,180,UPI
+433,27-04-25,6,Milk,Dairy,17,25,425,UPI
+434,08-01-25,7,Curd,Dairy,9,30,270,Card
+435,20-03-25,1,Rice,Groceries,5,50,250,Card
+436,09-06-25,9,Toothpaste,Personal Care,1,90,90,UPI
+437,19-07-25,3,Soap,Personal Care,16,30,480,Cash
+438,28-08-25,7,Curd,Dairy,11,30,330,Cash
+439,16-06-25,5,Biscuit,Snacks,4,20,80,UPI
+440,14-02-25,8,Oil,Groceries,17,180,3060,Card
+441,21-11-25,9,Toothpaste,Personal Care,6,90,540,Cash
+442,26-07-25,10,Chocolate,Snacks,15,25,375,Cash
+443,19-03-25,6,Milk,Dairy,9,25,225,UPI
+444,16-12-25,7,Curd,Dairy,6,30,180,Card
+445,20-02-25,7,Curd,Dairy,2,30,60,UPI
+446,31-07-25,2,Wheat,Groceries,14,45,630,Cash
+447,19-12-25,2,Wheat,Groceries,18,45,810,Cash
+448,14-07-25,9,Toothpaste,Personal Care,13,90,1170,UPI
+449,25-11-25,6,Milk,Dairy,14,25,350,UPI
+450,08-10-25,2,Wheat,Groceries,3,45,135,Cash
+451,20-04-25,1,Rice,Groceries,19,50,950,Card
+452,28-04-25,6,Milk,Dairy,7,25,175,Cash
+453,19-08-25,1,Rice,Groceries,9,50,450,Cash
+454,25-12-25,4,Shampoo,Personal Care,3,120,360,UPI
+455,20-05-25,8,Oil,Groceries,2,180,360,Cash
+456,04-03-25,6,Milk,Dairy,17,25,425,Card
+457,01-10-25,9,Toothpaste,Personal Care,1,90,90,UPI
+458,10-05-25,4,Shampoo,Personal Care,8,120,960,Card
+459,16-01-25,5,Biscuit,Snacks,5,20,100,UPI
+460,20-02-25,5,Biscuit,Snacks,9,20,180,Cash
+461,19-02-25,1,Rice,Groceries,13,50,650,Card
+462,24-06-25,5,Biscuit,Snacks,1,20,20,Cash
+463,11-08-25,8,Oil,Groceries,17,180,3060,Cash
+464,13-10-25,9,Toothpaste,Personal Care,10,90,900,Card
+465,07-03-25,2,Wheat,Groceries,3,45,135,UPI
+466,15-02-25,5,Biscuit,Snacks,5,20,100,Cash
+467,19-12-25,10,Chocolate,Snacks,15,25,375,Card
+468,09-05-25,1,Rice,Groceries,8,50,400,Card
+469,14-04-25,8,Oil,Groceries,7,180,1260,Cash
+470,21-02-25,9,Toothpaste,Personal Care,15,90,1350,Card
+471,12-09-25,2,Wheat,Groceries,15,45,675,Cash
+472,05-02-25,10,Chocolate,Snacks,13,25,325,UPI
+473,21-02-25,1,Rice,Groceries,10,50,500,Card
+474,23-05-25,1,Rice,Groceries,17,50,850,Card
+475,19-04-25,4,Shampoo,Personal Care,6,120,720,UPI
+476,10-06-25,6,Milk,Dairy,1,25,25,UPI
+477,13-01-25,2,Wheat,Groceries,2,45,90,Card
+478,20-02-25,10,Chocolate,Snacks,13,25,325,UPI
+479,05-06-25,7,Curd,Dairy,7,30,210,UPI
+480,03-05-25,1,Rice,Groceries,12,50,600,Card
+481,02-02-25,2,Wheat,Groceries,11,45,495,Card
+482,16-09-25,8,Oil,Groceries,8,180,1440,UPI
+483,30-09-25,1,Rice,Groceries,9,50,450,Card
+484,10-03-25,8,Oil,Groceries,5,180,900,Cash
+485,03-11-25,1,Rice,Groceries,10,50,500,Cash
+486,11-03-25,7,Curd,Dairy,19,30,570,UPI
+487,18-06-25,8,Oil,Groceries,5,180,900,UPI
+488,28-10-25,2,Wheat,Groceries,15,45,675,Card
+489,08-03-25,4,Shampoo,Personal Care,5,120,600,Cash
+490,03-11-25,6,Milk,Dairy,9,25,225,UPI
+491,19-09-25,2,Wheat,Groceries,11,45,495,Card
+492,10-01-25,1,Rice,Groceries,20,50,1000,Cash
+493,06-08-25,2,Wheat,Groceries,5,45,225,Card
+494,10-07-25,10,Chocolate,Snacks,13,25,325,UPI
+495,09-10-25,3,Soap,Personal Care,8,30,240,Card
+496,13-12-25,3,Soap,Personal Care,16,30,480,Card
+497,20-11-25,10,Chocolate,Snacks,14,25,350,Card
+498,30-04-25,8,Oil,Groceries,16,180,2880,UPI
+499,07-09-25,9,Toothpaste,Personal Care,2,90,180,Card
+500,24-02-25,7,Curd,Dairy,9,30,270,Cash
+501,18-03-25,1,Rice,Groceries,11,50,550,Card
+502,15-01-25,4,Shampoo,Personal Care,11,120,1320,Card
+503,29-06-25,6,Milk,Dairy,9,25,225,UPI
+504,02-08-25,9,Toothpaste,Personal Care,3,90,270,UPI
+505,31-07-25,7,Curd,Dairy,15,30,450,UPI
+506,23-06-25,3,Soap,Personal Care,6,30,180,Cash
+507,28-07-25,4,Shampoo,Personal Care,15,120,1800,UPI
+508,19-03-25,10,Chocolate,Snacks,11,25,275,UPI
+509,15-03-25,3,Soap,Personal Care,13,30,390,Cash
+510,22-06-25,2,Wheat,Groceries,6,45,270,Card
+511,18-05-25,1,Rice,Groceries,4,50,200,UPI
+512,30-03-25,3,Soap,Personal Care,19,30,570,Cash
+513,04-04-25,8,Oil,Groceries,12,180,2160,UPI
+514,05-01-25,10,Chocolate,Snacks,7,25,175,Cash
+515,27-08-25,1,Rice,Groceries,10,50,500,Cash
+516,23-11-25,9,Toothpaste,Personal Care,15,90,1350,Cash
+517,07-11-25,6,Milk,Dairy,2,25,50,Cash
+518,27-07-25,8,Oil,Groceries,5,180,900,Card
+519,12-08-25,10,Chocolate,Snacks,16,25,400,Card
+520,24-09-25,6,Milk,Dairy,9,25,225,Cash
+521,09-02-25,4,Shampoo,Personal Care,13,120,1560,Cash
+522,08-09-25,2,Wheat,Groceries,8,45,360,Card
+523,09-08-25,2,Wheat,Groceries,4,45,180,Cash
+524,17-08-25,1,Rice,Groceries,15,50,750,Card
+525,25-03-25,6,Milk,Dairy,20,25,500,UPI
+526,04-06-25,9,Toothpaste,Personal Care,14,90,1260,Card
+527,17-11-25,5,Biscuit,Snacks,9,20,180,Card
+528,17-04-25,5,Biscuit,Snacks,11,20,220,Card
+529,30-09-25,8,Oil,Groceries,20,180,3600,Card
+530,03-07-25,9,Toothpaste,Personal Care,6,90,540,Card
+531,29-12-25,1,Rice,Groceries,6,50,300,UPI
+532,27-04-25,10,Chocolate,Snacks,2,25,50,Card
+533,19-01-25,5,Biscuit,Snacks,20,20,400,UPI
+534,01-03-25,5,Biscuit,Snacks,8,20,160,Cash
+535,24-03-25,8,Oil,Groceries,12,180,2160,Cash
+536,01-05-25,5,Biscuit,Snacks,18,20,360,Card
+537,26-08-25,6,Milk,Dairy,12,25,300,Card
+538,07-07-25,8,Oil,Groceries,12,180,2160,Card
+539,30-08-25,6,Milk,Dairy,11,25,275,Card
+540,02-01-25,10,Chocolate,Snacks,4,25,100,UPI
+541,25-08-25,3,Soap,Personal Care,7,30,210,UPI
+542,11-07-25,2,Wheat,Groceries,12,45,540,UPI
+543,24-12-25,1,Rice,Groceries,16,50,800,Card
+544,23-07-25,2,Wheat,Groceries,2,45,90,Card
+545,12-09-25,10,Chocolate,Snacks,1,25,25,Cash
+546,08-06-25,3,Soap,Personal Care,18,30,540,Card
+547,13-03-25,1,Rice,Groceries,6,50,300,Card
+548,14-01-25,7,Curd,Dairy,16,30,480,Cash
+549,22-10-25,4,Shampoo,Personal Care,9,120,1080,UPI
+550,17-05-25,3,Soap,Personal Care,11,30,330,UPI
+551,24-07-25,10,Chocolate,Snacks,9,25,225,UPI
+552,11-12-25,7,Curd,Dairy,17,30,510,Cash
+553,01-05-25,10,Chocolate,Snacks,13,25,325,Card
+554,06-06-25,2,Wheat,Groceries,6,45,270,UPI
+555,13-10-25,10,Chocolate,Snacks,6,25,150,Card
+556,21-09-25,6,Milk,Dairy,13,25,325,Card
+557,28-09-25,9,Toothpaste,Personal Care,5,90,450,UPI
+558,26-05-25,1,Rice,Groceries,7,50,350,UPI
+559,03-06-25,8,Oil,Groceries,18,180,3240,Card
+560,28-05-25,4,Shampoo,Personal Care,17,120,2040,Card
+561,11-06-25,2,Wheat,Groceries,6,45,270,Card
+562,01-04-25,9,Toothpaste,Personal Care,10,90,900,Card
+563,03-07-25,9,Toothpaste,Personal Care,4,90,360,Cash
+564,06-12-25,1,Rice,Groceries,18,50,900,UPI
+565,04-03-25,4,Shampoo,Personal Care,11,120,1320,Cash
+566,07-01-25,6,Milk,Dairy,12,25,300,Card
+567,22-12-25,2,Wheat,Groceries,6,45,270,UPI
+568,20-01-25,8,Oil,Groceries,9,180,1620,UPI
+569,04-11-25,8,Oil,Groceries,11,180,1980,Card
+570,14-06-25,4,Shampoo,Personal Care,10,120,1200,UPI
+571,25-02-25,1,Rice,Groceries,14,50,700,Cash
+572,01-01-25,2,Wheat,Groceries,10,45,450,UPI
+573,11-09-25,7,Curd,Dairy,2,30,60,Cash
+574,13-06-25,5,Biscuit,Snacks,14,20,280,UPI
+575,26-03-25,3,Soap,Personal Care,12,30,360,Cash
+576,15-04-25,8,Oil,Groceries,18,180,3240,UPI
+577,05-12-25,1,Rice,Groceries,8,50,400,Cash
+578,15-04-25,6,Milk,Dairy,3,25,75,Cash
+579,26-04-25,4,Shampoo,Personal Care,9,120,1080,Cash
+580,07-04-25,7,Curd,Dairy,6,30,180,UPI
+581,18-10-25,7,Curd,Dairy,4,30,120,Card
+582,11-06-25,6,Milk,Dairy,14,25,350,UPI
+583,02-05-25,7,Curd,Dairy,4,30,120,Card
+584,02-02-25,5,Biscuit,Snacks,3,20,60,Card
+585,17-09-25,6,Milk,Dairy,17,25,425,UPI
+586,29-03-25,3,Soap,Personal Care,13,30,390,Card
+587,06-09-25,1,Rice,Groceries,17,50,850,Cash
+588,30-05-25,5,Biscuit,Snacks,1,20,20,Cash
+589,27-05-25,2,Wheat,Groceries,11,45,495,Card
+590,22-03-25,9,Toothpaste,Personal Care,18,90,1620,Cash
+591,23-11-25,7,Curd,Dairy,19,30,570,UPI
+592,03-12-25,8,Oil,Groceries,9,180,1620,Card
+593,25-07-25,1,Rice,Groceries,16,50,800,Card
+594,15-01-25,7,Curd,Dairy,3,30,90,Card
+595,16-08-25,10,Chocolate,Snacks,15,25,375,Cash
+596,05-04-25,9,Toothpaste,Personal Care,13,90,1170,Card
+597,26-11-25,7,Curd,Dairy,2,30,60,UPI
+598,01-05-25,5,Biscuit,Snacks,17,20,340,Cash
+599,30-11-25,8,Oil,Groceries,9,180,1620,UPI
+600,05-03-25,9,Toothpaste,Personal Care,12,90,1080,Cash
+601,05-12-25,10,Chocolate,Snacks,7,25,175,Card
+602,13-08-25,7,Curd,Dairy,15,30,450,Card
+603,11-04-25,6,Milk,Dairy,17,25,425,UPI
+604,17-10-25,6,Milk,Dairy,19,25,475,UPI
+605,14-10-25,6,Milk,Dairy,11,25,275,Cash
+606,05-02-25,5,Biscuit,Snacks,6,20,120,Cash
+607,14-08-25,3,Soap,Personal Care,7,30,210,Card
+608,14-10-25,9,Toothpaste,Personal Care,13,90,1170,UPI
+609,03-08-25,6,Milk,Dairy,2,25,50,Cash
+610,06-07-25,3,Soap,Personal Care,15,30,450,Card
+611,22-10-25,6,Milk,Dairy,18,25,450,UPI
+612,25-09-25,3,Soap,Personal Care,13,30,390,Cash
+613,21-07-25,3,Soap,Personal Care,2,30,60,UPI
+614,11-10-25,6,Milk,Dairy,19,25,475,Cash
+615,21-02-25,4,Shampoo,Personal Care,6,120,720,Cash
+616,09-08-25,2,Wheat,Groceries,1,45,45,UPI
+617,15-07-25,3,Soap,Personal Care,20,30,600,UPI
+618,02-09-25,10,Chocolate,Snacks,11,25,275,Cash
+619,19-01-25,10,Chocolate,Snacks,15,25,375,Card
+620,29-07-25,4,Shampoo,Personal Care,18,120,2160,Card
+621,13-06-25,7,Curd,Dairy,16,30,480,UPI
+622,27-02-25,3,Soap,Personal Care,16,30,480,UPI
+623,10-04-25,9,Toothpaste,Personal Care,9,90,810,Cash
+624,04-05-25,8,Oil,Groceries,12,180,2160,Card
+625,03-11-25,1,Rice,Groceries,5,50,250,Cash
+626,07-05-25,1,Rice,Groceries,17,50,850,UPI
+627,28-05-25,6,Milk,Dairy,12,25,300,UPI
+628,18-09-25,9,Toothpaste,Personal Care,2,90,180,Cash
+629,24-10-25,10,Chocolate,Snacks,3,25,75,Card
+630,29-04-25,5,Biscuit,Snacks,17,20,340,Cash
+631,23-07-25,6,Milk,Dairy,7,25,175,Card
+632,19-01-25,3,Soap,Personal Care,2,30,60,Cash
+633,30-04-25,1,Rice,Groceries,6,50,300,Card
+634,29-09-25,10,Chocolate,Snacks,16,25,400,Cash
+635,27-12-25,6,Milk,Dairy,7,25,175,Card
+636,25-10-25,5,Biscuit,Snacks,4,20,80,Card
+637,24-11-25,8,Oil,Groceries,5,180,900,Cash
+638,04-10-25,9,Toothpaste,Personal Care,20,90,1800,Cash
+639,30-07-25,5,Biscuit,Snacks,4,20,80,Cash
+640,20-01-25,4,Shampoo,Personal Care,11,120,1320,Cash
+641,20-04-25,6,Milk,Dairy,2,25,50,UPI
+642,28-04-25,10,Chocolate,Snacks,7,25,175,UPI
+643,23-07-25,6,Milk,Dairy,20,25,500,Cash
+644,17-03-25,7,Curd,Dairy,16,30,480,Card
+645,14-09-25,9,Toothpaste,Personal Care,12,90,1080,Card
+646,27-01-25,10,Chocolate,Snacks,1,25,25,Card
+647,19-11-25,2,Wheat,Groceries,6,45,270,UPI
+648,07-07-25,6,Milk,Dairy,15,25,375,Card
+649,24-09-25,9,Toothpaste,Personal Care,6,90,540,Card
+650,29-07-25,3,Soap,Personal Care,7,30,210,UPI
+651,11-12-25,6,Milk,Dairy,2,25,50,Cash
+652,05-08-25,8,Oil,Groceries,12,180,2160,UPI
+653,04-05-25,3,Soap,Personal Care,13,30,390,UPI
+654,18-12-25,10,Chocolate,Snacks,2,25,50,UPI
+655,15-04-25,7,Curd,Dairy,18,30,540,UPI
+656,08-04-25,6,Milk,Dairy,3,25,75,Cash
+657,19-09-25,9,Toothpaste,Personal Care,15,90,1350,Card
+658,26-04-25,8,Oil,Groceries,17,180,3060,Card
+659,22-12-25,10,Chocolate,Snacks,13,25,325,UPI
+660,06-07-25,3,Soap,Personal Care,13,30,390,Card
+661,13-01-25,2,Wheat,Groceries,14,45,630,Card
+662,14-10-25,7,Curd,Dairy,1,30,30,Cash
+663,08-09-25,10,Chocolate,Snacks,6,25,150,Cash
+664,03-02-25,7,Curd,Dairy,20,30,600,Card
+665,07-04-25,9,Toothpaste,Personal Care,14,90,1260,Card
+666,22-03-25,10,Chocolate,Snacks,3,25,75,UPI
+667,23-10-25,1,Rice,Groceries,8,50,400,UPI
+668,01-12-25,5,Biscuit,Snacks,1,20,20,Cash
+669,07-02-25,5,Biscuit,Snacks,16,20,320,UPI
+670,12-09-25,4,Shampoo,Personal Care,15,120,1800,UPI
+671,04-12-25,4,Shampoo,Personal Care,7,120,840,UPI
+672,31-12-25,4,Shampoo,Personal Care,2,120,240,Card
+673,12-01-25,5,Biscuit,Snacks,14,20,280,Cash
+674,22-02-25,8,Oil,Groceries,18,180,3240,UPI
+675,12-03-25,1,Rice,Groceries,19,50,950,Cash
+676,01-08-25,3,Soap,Personal Care,6,30,180,Card
+677,14-11-25,1,Rice,Groceries,20,50,1000,Cash
+678,26-09-25,3,Soap,Personal Care,19,30,570,Card
+679,13-09-25,3,Soap,Personal Care,14,30,420,Cash
+680,01-03-25,7,Curd,Dairy,20,30,600,UPI
+681,02-08-25,7,Curd,Dairy,3,30,90,Cash
+682,20-06-25,2,Wheat,Groceries,13,45,585,Cash
+683,18-11-25,8,Oil,Groceries,17,180,3060,UPI
+684,07-03-25,10,Chocolate,Snacks,7,25,175,UPI
+685,24-12-25,9,Toothpaste,Personal Care,9,90,810,Cash
+686,19-09-25,3,Soap,Personal Care,16,30,480,Card
+687,23-11-25,6,Milk,Dairy,14,25,350,UPI
+688,26-11-25,1,Rice,Groceries,18,50,900,Cash
+689,12-09-25,1,Rice,Groceries,11,50,550,Cash
+690,20-02-25,1,Rice,Groceries,17,50,850,Card
+691,20-03-25,3,Soap,Personal Care,14,30,420,UPI
+692,10-09-25,5,Biscuit,Snacks,18,20,360,Cash
+693,12-02-25,9,Toothpaste,Personal Care,10,90,900,UPI
+694,15-08-25,8,Oil,Groceries,1,180,180,Card
+695,21-04-25,9,Toothpaste,Personal Care,9,90,810,Cash
+696,15-03-25,6,Milk,Dairy,3,25,75,Cash
+697,27-06-25,6,Milk,Dairy,9,25,225,Cash
+698,23-11-25,2,Wheat,Groceries,17,45,765,UPI
+699,14-09-25,9,Toothpaste,Personal Care,4,90,360,UPI
+700,08-05-25,6,Milk,Dairy,4,25,100,Cash
+701,24-07-25,8,Oil,Groceries,11,180,1980,Cash
+702,10-05-25,9,Toothpaste,Personal Care,17,90,1530,Cash
+703,29-08-25,1,Rice,Groceries,3,50,150,UPI
+704,17-05-25,1,Rice,Groceries,10,50,500,Cash
+705,29-07-25,7,Curd,Dairy,1,30,30,UPI
+706,18-06-25,7,Curd,Dairy,1,30,30,UPI
+707,30-01-25,9,Toothpaste,Personal Care,12,90,1080,UPI
+708,17-10-25,9,Toothpaste,Personal Care,13,90,1170,Cash
+709,09-04-25,3,Soap,Personal Care,4,30,120,UPI
+710,26-03-25,7,Curd,Dairy,15,30,450,Cash
+711,14-02-25,6,Milk,Dairy,6,25,150,Cash
+712,01-10-25,7,Curd,Dairy,12,30,360,UPI
+713,12-08-25,5,Biscuit,Snacks,6,20,120,UPI
+714,16-11-25,1,Rice,Groceries,12,50,600,UPI
+715,10-09-25,9,Toothpaste,Personal Care,9,90,810,Card
+716,06-06-25,1,Rice,Groceries,5,50,250,UPI
+717,07-02-25,7,Curd,Dairy,10,30,300,UPI
+718,14-06-25,9,Toothpaste,Personal Care,9,90,810,Cash
+719,21-11-25,5,Biscuit,Snacks,20,20,400,Cash
+720,23-08-25,8,Oil,Groceries,15,180,2700,Cash
+721,29-12-25,9,Toothpaste,Personal Care,10,90,900,Cash
+722,27-05-25,7,Curd,Dairy,6,30,180,UPI
+723,14-07-25,9,Toothpaste,Personal Care,3,90,270,UPI
+724,29-11-25,4,Shampoo,Personal Care,13,120,1560,Card
+725,03-04-25,6,Milk,Dairy,20,25,500,UPI
+726,02-06-25,4,Shampoo,Personal Care,13,120,1560,UPI
+727,22-06-25,1,Rice,Groceries,16,50,800,Cash
+728,25-06-25,9,Toothpaste,Personal Care,9,90,810,Cash
+729,03-09-25,3,Soap,Personal Care,2,30,60,Card
+730,06-03-25,8,Oil,Groceries,20,180,3600,Card
+731,26-05-25,10,Chocolate,Snacks,16,25,400,UPI
+732,02-04-25,6,Milk,Dairy,15,25,375,Card
+733,08-08-25,1,Rice,Groceries,18,50,900,UPI
+734,24-12-25,8,Oil,Groceries,15,180,2700,UPI
+735,13-05-25,10,Chocolate,Snacks,14,25,350,UPI
+736,15-09-25,10,Chocolate,Snacks,9,25,225,UPI
+737,12-07-25,8,Oil,Groceries,20,180,3600,UPI
+738,25-01-25,9,Toothpaste,Personal Care,9,90,810,Card
+739,28-09-25,3,Soap,Personal Care,13,30,390,UPI
+740,16-09-25,1,Rice,Groceries,10,50,500,Cash
+741,16-01-25,4,Shampoo,Personal Care,17,120,2040,Cash
+742,23-04-25,4,Shampoo,Personal Care,9,120,1080,Card
+743,06-07-25,1,Rice,Groceries,17,50,850,UPI
+744,21-10-25,5,Biscuit,Snacks,1,20,20,UPI
+745,18-09-25,10,Chocolate,Snacks,4,25,100,Cash
+746,15-04-25,10,Chocolate,Snacks,10,25,250,Card
+747,30-06-25,9,Toothpaste,Personal Care,1,90,90,Cash
+748,03-05-25,9,Toothpaste,Personal Care,14,90,1260,Cash
+749,24-04-25,6,Milk,Dairy,1,25,25,Card
+750,26-03-25,3,Soap,Personal Care,2,30,60,Cash
+751,07-12-25,3,Soap,Personal Care,10,30,300,UPI
+752,01-07-25,10,Chocolate,Snacks,13,25,325,Card
+753,17-10-25,2,Wheat,Groceries,12,45,540,UPI
+754,21-08-25,2,Wheat,Groceries,6,45,270,Cash
+755,01-04-25,10,Chocolate,Snacks,12,25,300,Card
+756,17-10-25,1,Rice,Groceries,8,50,400,Card
+757,18-11-25,9,Toothpaste,Personal Care,11,90,990,Cash
+758,05-09-25,8,Oil,Groceries,5,180,900,Cash
+759,29-10-25,2,Wheat,Groceries,16,45,720,Cash
+760,29-10-25,5,Biscuit,Snacks,12,20,240,Card
+761,02-06-25,8,Oil,Groceries,2,180,360,Card
+762,24-05-25,5,Biscuit,Snacks,5,20,100,Card
+763,09-07-25,6,Milk,Dairy,15,25,375,Cash
+764,18-12-25,10,Chocolate,Snacks,4,25,100,UPI
+765,13-02-25,6,Milk,Dairy,11,25,275,UPI
+766,26-11-25,1,Rice,Groceries,20,50,1000,UPI
+767,09-01-25,9,Toothpaste,Personal Care,10,90,900,Cash
+768,12-10-25,8,Oil,Groceries,15,180,2700,UPI
+769,26-07-25,7,Curd,Dairy,14,30,420,UPI
+770,06-07-25,10,Chocolate,Snacks,8,25,200,Cash
+771,12-07-25,10,Chocolate,Snacks,12,25,300,Card
+772,24-10-25,8,Oil,Groceries,20,180,3600,UPI
+773,02-11-25,8,Oil,Groceries,4,180,720,UPI
+774,21-09-25,2,Wheat,Groceries,16,45,720,Card
+775,27-02-25,4,Shampoo,Personal Care,2,120,240,Card
+776,16-05-25,5,Biscuit,Snacks,1,20,20,Card
+777,27-04-25,10,Chocolate,Snacks,9,25,225,Card
+778,19-12-25,3,Soap,Personal Care,9,30,270,Card
+779,04-11-25,6,Milk,Dairy,18,25,450,Card
+780,28-04-25,9,Toothpaste,Personal Care,11,90,990,Card
+781,24-03-25,8,Oil,Groceries,19,180,3420,UPI
+782,13-03-25,2,Wheat,Groceries,6,45,270,UPI
+783,18-04-25,7,Curd,Dairy,18,30,540,Cash
+784,20-08-25,1,Rice,Groceries,16,50,800,Cash
+785,01-11-25,6,Milk,Dairy,19,25,475,UPI
+786,22-12-25,5,Biscuit,Snacks,4,20,80,UPI
+787,12-01-25,7,Curd,Dairy,8,30,240,Card
+788,12-03-25,6,Milk,Dairy,12,25,300,UPI
+789,09-04-25,9,Toothpaste,Personal Care,13,90,1170,Card
+790,21-09-25,2,Wheat,Groceries,14,45,630,Cash
+791,05-11-25,1,Rice,Groceries,3,50,150,Card
+792,25-12-25,4,Shampoo,Personal Care,13,120,1560,Cash
+793,10-07-25,10,Chocolate,Snacks,2,25,50,Cash
+794,20-09-25,7,Curd,Dairy,7,30,210,Card
+795,06-11-25,10,Chocolate,Snacks,16,25,400,UPI
+796,17-04-25,7,Curd,Dairy,16,30,480,Card
+797,30-12-25,5,Biscuit,Snacks,9,20,180,Cash
+798,15-09-25,10,Chocolate,Snacks,2,25,50,UPI
+799,11-01-25,3,Soap,Personal Care,20,30,600,Cash
+800,10-08-25,9,Toothpaste,Personal Care,20,90,1800,UPI
+801,13-01-25,1,Rice,Groceries,6,50,300,UPI
+802,15-12-25,5,Biscuit,Snacks,14,20,280,Cash
+803,03-07-25,10,Chocolate,Snacks,7,25,175,Cash
+804,25-04-25,1,Rice,Groceries,18,50,900,Cash
+805,10-04-25,3,Soap,Personal Care,3,30,90,Cash
+806,11-06-25,7,Curd,Dairy,13,30,390,Cash
+807,07-12-25,10,Chocolate,Snacks,9,25,225,Card
+808,20-06-25,4,Shampoo,Personal Care,12,120,1440,UPI
+809,27-11-25,1,Rice,Groceries,9,50,450,Cash
+810,24-02-25,2,Wheat,Groceries,9,45,405,Cash
+811,25-11-25,9,Toothpaste,Personal Care,19,90,1710,Cash
+812,24-11-25,3,Soap,Personal Care,17,30,510,Card
+813,27-08-25,5,Biscuit,Snacks,1,20,20,UPI
+814,21-07-25,9,Toothpaste,Personal Care,12,90,1080,Cash
+815,05-09-25,2,Wheat,Groceries,7,45,315,Card
+816,01-05-25,2,Wheat,Groceries,5,45,225,Cash
+817,16-01-25,7,Curd,Dairy,8,30,240,Card
+818,19-06-25,6,Milk,Dairy,17,25,425,Card
+819,09-07-25,2,Wheat,Groceries,19,45,855,UPI
+820,07-01-25,10,Chocolate,Snacks,11,25,275,Cash
+821,28-02-25,2,Wheat,Groceries,1,45,45,Cash
+822,10-04-25,4,Shampoo,Personal Care,7,120,840,Cash
+823,25-05-25,1,Rice,Groceries,13,50,650,UPI
+824,12-11-25,8,Oil,Groceries,15,180,2700,Cash
+825,08-06-25,1,Rice,Groceries,19,50,950,Cash
+826,12-12-25,4,Shampoo,Personal Care,15,120,1800,Cash
+827,01-01-25,3,Soap,Personal Care,2,30,60,Card
+828,03-03-25,5,Biscuit,Snacks,4,20,80,UPI
+829,22-08-25,3,Soap,Personal Care,5,30,150,Cash
+830,20-11-25,8,Oil,Groceries,19,180,3420,Card
+831,17-04-25,5,Biscuit,Snacks,14,20,280,Cash
+832,25-08-25,2,Wheat,Groceries,14,45,630,Cash
+833,09-12-25,3,Soap,Personal Care,15,30,450,Cash
+834,19-08-25,5,Biscuit,Snacks,11,20,220,Card
+835,27-04-25,6,Milk,Dairy,5,25,125,Cash
+836,02-10-25,7,Curd,Dairy,19,30,570,Card
+837,14-05-25,5,Biscuit,Snacks,7,20,140,Card
+838,13-10-25,2,Wheat,Groceries,7,45,315,Card
+839,17-02-25,5,Biscuit,Snacks,10,20,200,Card
+840,31-01-25,2,Wheat,Groceries,5,45,225,UPI
+841,31-07-25,4,Shampoo,Personal Care,15,120,1800,UPI
+842,22-12-25,2,Wheat,Groceries,13,45,585,Card
+843,24-09-25,2,Wheat,Groceries,13,45,585,UPI
+844,12-03-25,1,Rice,Groceries,2,50,100,UPI
+845,30-05-25,5,Biscuit,Snacks,16,20,320,Card
+846,21-08-25,3,Soap,Personal Care,3,30,90,Card
+847,25-02-25,5,Biscuit,Snacks,19,20,380,UPI
+848,26-05-25,1,Rice,Groceries,8,50,400,Cash
+849,16-03-25,6,Milk,Dairy,2,25,50,UPI
+850,29-09-25,7,Curd,Dairy,6,30,180,UPI
+851,20-06-25,5,Biscuit,Snacks,8,20,160,Card
+852,18-03-25,3,Soap,Personal Care,2,30,60,Card
+853,25-04-25,4,Shampoo,Personal Care,2,120,240,Cash
+854,11-01-25,6,Milk,Dairy,6,25,150,Cash
+855,02-07-25,9,Toothpaste,Personal Care,4,90,360,Cash
+856,23-06-25,8,Oil,Groceries,2,180,360,UPI
+857,20-06-25,5,Biscuit,Snacks,10,20,200,Card
+858,05-12-25,5,Biscuit,Snacks,11,20,220,Card
+859,15-12-25,5,Biscuit,Snacks,4,20,80,Card
+860,27-03-25,1,Rice,Groceries,11,50,550,UPI
+861,14-06-25,8,Oil,Groceries,18,180,3240,UPI
+862,16-10-25,6,Milk,Dairy,3,25,75,Cash
+863,06-01-25,3,Soap,Personal Care,20,30,600,UPI
+864,25-09-25,1,Rice,Groceries,4,50,200,UPI
+865,24-11-25,1,Rice,Groceries,11,50,550,UPI
+866,15-07-25,1,Rice,Groceries,6,50,300,Cash
+867,07-09-25,10,Chocolate,Snacks,16,25,400,Card
+868,14-11-25,2,Wheat,Groceries,2,45,90,Card
+869,04-05-25,7,Curd,Dairy,2,30,60,Cash
+870,01-07-25,9,Toothpaste,Personal Care,11,90,990,Card
+871,30-12-25,4,Shampoo,Personal Care,5,120,600,Cash
+872,15-05-25,1,Rice,Groceries,13,50,650,Cash
+873,03-03-25,4,Shampoo,Personal Care,7,120,840,UPI
+874,10-10-25,9,Toothpaste,Personal Care,11,90,990,Cash
+875,11-07-25,10,Chocolate,Snacks,7,25,175,UPI
+876,29-11-25,7,Curd,Dairy,19,30,570,Card
+877,14-02-25,6,Milk,Dairy,20,25,500,Cash
+878,24-11-25,1,Rice,Groceries,3,50,150,Cash
+879,28-03-25,8,Oil,Groceries,2,180,360,Card
+880,16-03-25,3,Soap,Personal Care,5,30,150,Card
+881,20-05-25,3,Soap,Personal Care,13,30,390,Card
+882,18-05-25,8,Oil,Groceries,17,180,3060,UPI
+883,26-06-25,4,Shampoo,Personal Care,4,120,480,Card
+884,15-07-25,2,Wheat,Groceries,20,45,900,UPI
+885,29-12-25,2,Wheat,Groceries,19,45,855,UPI
+886,06-01-25,4,Shampoo,Personal Care,5,120,600,Cash
+887,03-01-25,7,Curd,Dairy,3,30,90,Card
+888,04-08-25,9,Toothpaste,Personal Care,2,90,180,UPI
+889,22-05-25,6,Milk,Dairy,17,25,425,Card
+890,27-03-25,10,Chocolate,Snacks,20,25,500,Cash
+891,05-12-25,6,Milk,Dairy,1,25,25,UPI
+892,19-11-25,3,Soap,Personal Care,14,30,420,UPI
+893,23-08-25,3,Soap,Personal Care,16,30,480,Card
+894,08-07-25,1,Rice,Groceries,15,50,750,Cash
+895,10-10-25,3,Soap,Personal Care,8,30,240,UPI
+896,02-11-25,4,Shampoo,Personal Care,19,120,2280,Cash
+897,30-07-25,9,Toothpaste,Personal Care,8,90,720,Cash
+898,10-12-25,2,Wheat,Groceries,14,45,630,UPI
+899,22-09-25,6,Milk,Dairy,6,25,150,Cash
+900,23-05-25,8,Oil,Groceries,3,180,540,Cash
+901,29-06-25,3,Soap,Personal Care,4,30,120,Card
+902,23-04-25,6,Milk,Dairy,5,25,125,UPI
+903,13-10-25,5,Biscuit,Snacks,7,20,140,Cash
+904,07-07-25,4,Shampoo,Personal Care,6,120,720,UPI
+905,26-04-25,6,Milk,Dairy,8,25,200,UPI
+906,27-07-25,8,Oil,Groceries,14,180,2520,UPI
+907,21-06-25,9,Toothpaste,Personal Care,17,90,1530,Cash
+908,04-11-25,1,Rice,Groceries,9,50,450,Card
+909,18-02-25,10,Chocolate,Snacks,20,25,500,Cash
+910,14-05-25,9,Toothpaste,Personal Care,1,90,90,Cash
+911,07-02-25,3,Soap,Personal Care,16,30,480,Cash
+912,06-06-25,5,Biscuit,Snacks,2,20,40,UPI
+913,23-09-25,5,Biscuit,Snacks,8,20,160,UPI
+914,12-01-25,6,Milk,Dairy,19,25,475,Cash
+915,24-12-25,6,Milk,Dairy,5,25,125,Card
+916,18-01-25,2,Wheat,Groceries,9,45,405,UPI
+917,22-09-25,8,Oil,Groceries,17,180,3060,Cash
+918,03-03-25,8,Oil,Groceries,3,180,540,UPI
+919,29-12-25,7,Curd,Dairy,4,30,120,UPI
+920,02-08-25,1,Rice,Groceries,13,50,650,Cash
+921,09-02-25,7,Curd,Dairy,7,30,210,Card
+922,21-08-25,3,Soap,Personal Care,16,30,480,Cash
+923,20-12-25,7,Curd,Dairy,20,30,600,Cash
+924,13-11-25,5,Biscuit,Snacks,12,20,240,UPI
+925,11-04-25,6,Milk,Dairy,9,25,225,Card
+926,28-12-25,10,Chocolate,Snacks,4,25,100,Card
+927,04-01-25,6,Milk,Dairy,7,25,175,Card
+928,20-02-25,5,Biscuit,Snacks,3,20,60,Cash
+929,12-05-25,10,Chocolate,Snacks,12,25,300,Cash
+930,25-08-25,4,Shampoo,Personal Care,14,120,1680,Cash
+931,27-02-25,6,Milk,Dairy,10,25,250,UPI
+932,17-06-25,3,Soap,Personal Care,10,30,300,Card
+933,01-03-25,9,Toothpaste,Personal Care,1,90,90,UPI
+934,19-01-25,2,Wheat,Groceries,7,45,315,Card
+935,15-02-25,5,Biscuit,Snacks,9,20,180,UPI
+936,06-03-25,5,Biscuit,Snacks,6,20,120,Cash
+937,10-11-25,10,Chocolate,Snacks,10,25,250,Cash
+938,09-08-25,1,Rice,Groceries,14,50,700,Card
+939,21-12-25,9,Toothpaste,Personal Care,8,90,720,Cash
+940,01-02-25,9,Toothpaste,Personal Care,7,90,630,Card
+941,19-11-25,10,Chocolate,Snacks,8,25,200,UPI
+942,11-12-25,2,Wheat,Groceries,12,45,540,Card
+943,19-03-25,1,Rice,Groceries,3,50,150,Cash
+944,24-08-25,1,Rice,Groceries,14,50,700,UPI
+945,14-03-25,6,Milk,Dairy,9,25,225,Card
+946,28-08-25,9,Toothpaste,Personal Care,20,90,1800,Card
+947,22-01-25,5,Biscuit,Snacks,17,20,340,Cash
+948,26-06-25,10,Chocolate,Snacks,3,25,75,Card
+949,20-01-25,7,Curd,Dairy,15,30,450,UPI
+950,18-04-25,4,Shampoo,Personal Care,15,120,1800,Card
+951,12-04-25,6,Milk,Dairy,15,25,375,Cash
+952,24-11-25,4,Shampoo,Personal Care,17,120,2040,UPI
+953,22-02-25,10,Chocolate,Snacks,18,25,450,Cash
+954,14-06-25,6,Milk,Dairy,6,25,150,UPI
+955,04-09-25,6,Milk,Dairy,2,25,50,Cash
+956,27-07-25,8,Oil,Groceries,11,180,1980,UPI
+957,05-06-25,6,Milk,Dairy,2,25,50,Cash
+958,13-10-25,10,Chocolate,Snacks,9,25,225,Card
+959,07-10-25,1,Rice,Groceries,4,50,200,Card
+960,09-04-25,9,Toothpaste,Personal Care,12,90,1080,Cash
+961,23-06-25,3,Soap,Personal Care,11,30,330,Cash
+962,01-02-25,9,Toothpaste,Personal Care,4,90,360,Cash
+963,13-10-25,7,Curd,Dairy,4,30,120,Cash
+964,09-03-25,9,Toothpaste,Personal Care,3,90,270,Cash
+965,08-10-25,2,Wheat,Groceries,9,45,405,UPI
+966,09-01-25,10,Chocolate,Snacks,16,25,400,Cash
+967,09-04-25,3,Soap,Personal Care,9,30,270,Card
+968,09-03-25,1,Rice,Groceries,3,50,150,UPI
+969,04-12-25,7,Curd,Dairy,17,30,510,Card
+970,17-05-25,7,Curd,Dairy,13,30,390,Card
+971,23-09-25,3,Soap,Personal Care,10,30,300,Cash
+972,04-08-25,5,Biscuit,Snacks,10,20,200,Card
+973,09-05-25,6,Milk,Dairy,1,25,25,UPI
+974,22-03-25,5,Biscuit,Snacks,19,20,380,UPI
+975,12-08-25,9,Toothpaste,Personal Care,16,90,1440,UPI
+976,02-12-25,3,Soap,Personal Care,11,30,330,Card
+977,05-10-25,7,Curd,Dairy,13,30,390,Cash
+978,14-06-25,3,Soap,Personal Care,7,30,210,Cash
+979,01-06-25,6,Milk,Dairy,6,25,150,Cash
+980,25-02-25,3,Soap,Personal Care,16,30,480,UPI
+981,20-11-25,7,Curd,Dairy,15,30,450,UPI
+982,10-10-25,5,Biscuit,Snacks,19,20,380,UPI
+983,18-08-25,10,Chocolate,Snacks,20,25,500,Card
+984,11-02-25,10,Chocolate,Snacks,14,25,350,Card
+985,17-04-25,6,Milk,Dairy,13,25,325,UPI
+986,13-03-25,6,Milk,Dairy,1,25,25,Cash
+987,06-11-25,2,Wheat,Groceries,13,45,585,Card
+988,09-09-25,1,Rice,Groceries,8,50,400,Cash
+989,22-04-25,9,Toothpaste,Personal Care,13,90,1170,Cash
+990,15-04-25,4,Shampoo,Personal Care,14,120,1680,Cash
+991,01-09-25,9,Toothpaste,Personal Care,4,90,360,Card
+992,20-12-25,8,Oil,Groceries,19,180,3420,Cash
+993,12-08-25,1,Rice,Groceries,9,50,450,Card
+994,22-02-25,1,Rice,Groceries,3,50,150,Cash
+995,14-08-25,4,Shampoo,Personal Care,6,120,720,Card
+996,09-11-25,4,Shampoo,Personal Care,11,120,1320,UPI
+997,09-10-25,6,Milk,Dairy,16,25,400,Cash
+998,11-11-25,3,Soap,Personal Care,13,30,390,Cash
+999,14-10-25,3,Soap,Personal Care,5,30,150,UPI
+1000,01-08-25,9,Toothpaste,Personal Care,9,90,810,Card
